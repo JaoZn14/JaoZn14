@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá João Marcos
+Meu nome é João Marcos. 
 
-<!--
-**JaoZn14/JaoZn14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante do ensino médio no Colégio Batista Da Unidade De Betim.
 
-Here are some ideas to get you started:
+Tenho 15 Anos Nasci Em Betim no Dia 24/03/2011.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estou estudando várias matérias no curso de Informática como Ux/Ui, Linguagem De Programação, Versionamento e etc.
+
+Tenhos alguns objetivos de vida como conquistar no futuro uma casa própria, ter um computador melhor, ter uma condição financeira e vários outros objetivos.
+
+Gosto de jogar alguns jogos como rocket league e também gosto de tocar teclado.
+
+Tenho interesses em comprar algumas coisas como um mouse novo.
+
+Estou aprendendo a programar um portugol utilizando o visualg
